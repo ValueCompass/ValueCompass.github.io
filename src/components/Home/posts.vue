@@ -73,27 +73,27 @@ const posts = ref([
   
   {
     title:
-      "IROTE: Human-like Traits Elicitation of Large Language Model via In-Context Self-Reflective Optimization",
-    date: "2025-8-12",
-    image: "irote.png",
-    tags: ["evaluation","analysis"],
-    permalink: "/irote_llm_traits",
+      "Whose Values Are Generated? Measuring Visual Value Leakage in Multilingual Text-to-Image Generation",
+    date: "2026-11-03",
+    image: "visual_value_leakage.png",
+    tags: ["evaluation", "analysis"],
+    permalink: "/visual_value_leakage",
   },
   {
     title:
-      "MoHoBench: Assessing Honesty of Multimodal Large Language Models via Unanswerable Visual Questions",
-    date: "2025-7-29",
-    image: "mohobench.png",
-    tags: ["evaluation"],
-    permalink: "/mohobench_mllm_honesty",
+      "Whose Values, Which Contexts, and What Signals? Grounding Cultural Value Alignment with Re3Culture",
+    date: "2026-10-30",
+    image: "re3culture.png",
+    tags: ["alignment", "dataset"],
+    permalink: "/re3culture",
   },
   {
     title:
-      "Towards Better Value Principles for Large Language Model Alignment: A Systematic Evaluation and Enhancement",
-    date: "2025-7-27",
-    image: "value_principles.png",
-    tags: ["evaluation","alignment"],
-    permalink: "/better_value_principles",
+      "Validity-Aware Assessment of LLM Value Orientation via Subset Item Response Theory",
+    date: "2026-10-29",
+    image: "validity_aware_value_assessment.jpg",
+    tags: ["evaluation", "analysis"],
+    permalink: "/validity_aware_value_assessment",
   },
 ]);
 </script>
